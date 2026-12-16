@@ -64,12 +64,15 @@ If the update does not show, remove the home screen icon and re-add it (Part 2).
 
 ## Editing your Truths and Dares
 
-Everything lives on your device, not on GitHub. The public link only holds the empty game shell. Your custom list never leaves the iPad.
+All built-in truths and dares are inside `index.html`, so anyone with the public link (or the public GitHub repo) can read them. Items you add or edit in the app are saved only on that device and are not uploaded.
+
+When a new version changes the built-in list, the new list replaces the old built-ins on every device. Items you added yourself are kept; edits you made to built-in items are not.
 
 1. Open the game from the home screen icon.
 2. Tap the **pencil** icon (top right).
 3. **Add / edit / delete** any item inline, or:
-   - **Import** a spreadsheet exported as CSV. Columns: `Type, Level, Timer, Text` (Type = Truth/Dare, Level = Wimpy/Easy/Medium/Hard/Extreme, Timer = seconds or blank). A header row is optional.
+   - **Import** a spreadsheet exported as CSV. Columns: `Type, Level, Timer, Text` (Type = Truth/Dare, Level = a number from 1 to 10.9, e.g. `4.5`; Timer = seconds or blank). A header row is optional.
+   - Start the text with 👨 or 👩 to make it men-only or women-only; 😏 or no emoji means anyone. Any later 👨 / 👩 / 😏 in the text is replaced by another player's face.
    - On import you choose **Replace** the whole list or **Add** to it.
    - **Export** writes your current list back out as a `.txt` you can keep as a backup.
 
@@ -82,7 +85,7 @@ Everything lives on your device, not on GitHub. The public link only holds the e
 - Tap **Truth** or **Dare**.
 - Timed dares: tap the play button, the last 5 seconds beep, a buzzer ends it.
 - **Punishment** gives that player a dare as a penalty; tap **Back to original** to return to their first card. **Done** moves to the next spin.
-- **Difficulty** (top bar) switches Wimpy / Easy / Medium / Hard / Extreme at any time.
+- **Difficulty** (top bar) goes from level 1 to 10. Use the ‹ › arrows to step down or up, or tap the level to pick one, at any time.
 - Dares and truths never repeat until the whole set for that level has been used.
 
 ---
